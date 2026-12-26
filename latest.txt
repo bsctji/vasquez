@@ -1,8 +1,13 @@
 Vasquez update
-version=0.08v
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/0.08v/Vasquez.exe
-size=2863104
-sha256=dc854841b9c444e1d69a3a546bd96e9f4f9a69086301397d593dd5ed5d381611
-note=Vasquez updates itself from here on
-note=Go back to the version before from the same window
-signature=V01Po8ytSRZ7GlkKNHacLkajkexW7hyXRX2a7CXyeEJzHI680jR8pBPHG75ucNrH5fnuMLtEFw6/Z5WF/e1XOtyt4VDoEi6kWAYdOymQRTeW5oSdvZ90OlGlnkPtxnVETEMUGQFM/oMavlu8ZJPkFkkk0zL0ih9H31x80S2Bkl2g0WonOcyaRyPdGICnAgSsVUG7mbA3e6wvT3NbD8TCE0O6fXCv4hPpanCt++IbCNHTjW4n7FCOZgm9T8/JBC7uKj3xXazGCLz1Sr+RdUY5f3sbQYFwBMN6L9Q4wLGSZ6nr3ihhW3KplAgmZJI1RX7apscEBnyX+rkBuV5Ek59CqrNdQ8jhvsAKPPT67psXG/r+6LLakhl8UpnTwrV7UmUdrGIIjD/xl+EAcMclOE/kaxrtRMKoKkfI/VTFeyz4VlkYpXQN5BLjtLO+U+QjrDxBZ9lYSdCR196FfX2cAbxx5g2c+O/OZPSH+qSdst534G6qt10dsi5dUOlxdNY9Pi2p
+version=0.09v
+release=v0.11.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.11.0/Vasquez.exe
+size=2916352
+sha256=aca67e7bd1621638642ff79a3463fc585cf09a4acfae6b643bac989189553b79
+note=Benchmark shows if the CPU or graphics card holds FPS back
+note=Compares your fights before and after setup
+note=Set up for me: one button, shows every change first
+note=Windows check with fixes, on the Self-check page
+note=Backups page, new Overview and a fourth theme
+note=New version numbers: this one shows as v0.11.0
+signature=WOD64MBIDhJIecxwI2RC9+iy31hxiXUUeH1WA3X+GojJGgKJWSoaGenMX32Sg36xIpxLpb8RI9HQ7V7tOAH/KRGdpO4cW9T9fIa92PnmRlynTyMqrBVFT4fS0qfhGupDuYZelJ7pX3n6inB+mOuA0bRgG+bpqpeLn3MsXwdj5aB/KS+SGXaA9RWBwqzH/wN+vNPwIRyV2gIKOhUtFMkCMuQrENNTRcmu7kzYZf2mq/TQ6NRN3yy0gI9/D0LnXOkZM9qZQC/PWoil2AICUooDN1Aa5CMxXk4mxvWjdjy/PrvC7e65oKR5Hc0Rfh7QYRJoDXUeiSWEZTs69poFAIR1QsOC0uIyQcSLQ9ZsjfH4z9zYS9ylIbF1J+LHD9DH37jfIOczOTD3xgMWwhFM1EWLLGaXL29G4dwFB+4klESu8CZaUooXe4LE6HFNKzt8uaMOcxrOZzBCN9KgqapCPX7YPTqmNnhHKHwJ8RPbFLBsL25Xct/seJ0O0VHodYH5z7OC
