@@ -2,6 +2,15 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.13.0
+
+- New Tools page. The mouse test shows how often your mouse reports. FiveM loses FPS with 4000 and 8000 Hz mice.
+- Clean the files FiveM keeps from servers. It frees space, it doesn't add FPS.
+- See if Windows' memory integrity is on, and what it costs.
+- Benchmark now records what was busy at each stutter: apps, the drive, RAM, graphics memory or the card. Press See causes.
+- Self-check shows the mouse and memory integrity too.
+- 0.08v shows this version as 0.11v, because it only knows the old numbers.
+
 ## v0.12.1
 
 - New look for every page, with a grouped menu and color icons. Overview is now called Home.
