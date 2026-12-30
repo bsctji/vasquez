@@ -2,6 +2,15 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.12.1
+
+- New look for every page, with a grouped menu and color icons. Overview is now called Home.
+- Sharper text, drawn the way Windows draws its own.
+- New logo: five FPS bars that form a V.
+- Click your graphics card on Home to see your PC's parts.
+- The first start switches dark themes to the new gray and blue one. You can switch back at the bottom left.
+- 0.08v shows this version as 0.10v, because it only knows the old numbers.
+
 ## v0.11.0
 
 - Benchmark says what holds FPS back: the CPU, the graphics card, your FPS limit or the screen.

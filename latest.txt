@@ -1,13 +1,11 @@
 Vasquez update
-version=0.09v
-release=v0.11.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.11.0/Vasquez.exe
-size=2916352
-sha256=aca67e7bd1621638642ff79a3463fc585cf09a4acfae6b643bac989189553b79
-note=Benchmark shows if the CPU or graphics card holds FPS back
-note=Compares your fights before and after setup
-note=Set up for me: one button, shows every change first
-note=Windows check with fixes, on the Self-check page
-note=Backups page, new Overview and a fourth theme
-note=New version numbers: this one shows as v0.11.0
-signature=WOD64MBIDhJIecxwI2RC9+iy31hxiXUUeH1WA3X+GojJGgKJWSoaGenMX32Sg36xIpxLpb8RI9HQ7V7tOAH/KRGdpO4cW9T9fIa92PnmRlynTyMqrBVFT4fS0qfhGupDuYZelJ7pX3n6inB+mOuA0bRgG+bpqpeLn3MsXwdj5aB/KS+SGXaA9RWBwqzH/wN+vNPwIRyV2gIKOhUtFMkCMuQrENNTRcmu7kzYZf2mq/TQ6NRN3yy0gI9/D0LnXOkZM9qZQC/PWoil2AICUooDN1Aa5CMxXk4mxvWjdjy/PrvC7e65oKR5Hc0Rfh7QYRJoDXUeiSWEZTs69poFAIR1QsOC0uIyQcSLQ9ZsjfH4z9zYS9ylIbF1J+LHD9DH37jfIOczOTD3xgMWwhFM1EWLLGaXL29G4dwFB+4klESu8CZaUooXe4LE6HFNKzt8uaMOcxrOZzBCN9KgqapCPX7YPTqmNnhHKHwJ8RPbFLBsL25Xct/seJ0O0VHodYH5z7OC
+version=0.10v
+release=v0.12.1
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.12.1/Vasquez.exe
+size=2365952
+sha256=8151bc9dd469b9e3e691f35e356ef8ae1a60db0e2f7ff14252cf7e0b57942cb7
+note=New look for every page, with a grouped menu and color icons
+note=Sharper text
+note=New logo: five FPS bars that form a V
+note=Click your graphics card on Home to see your PC's parts
+signature=TC315mm9gfr3QyWQX+g6YiQFYnzDj5ASd0rOea4twUo2tfCUjTYJe+86wymgxcB/OkDFnyKsh57D6HSGvz/mbvgw2l3UzRJ5N0gvkxRpRYHriTr+DjMRZ5cJn8mzskffWJz3M4X0DE0W73u7lYgpJQURApuQ0n3TxTWU9mGMUswsEeB+l71ppqsSybd21dXA7QoUTtdhG8JLOJeV450EkTwHrGoFOJpRVXLTdjBzfqq724nPeuPzQVZIDno+HaND4FKHxYxGoDvAR8rPbjjPCI+hQMiNzsvyKh5j8Kg+CHrhOKGfhAB3yXYR8lazX62l60UHpZRbtlz83Kn+AhnVAJHBcZYNPX8H7JdTTxq7uayeRf81BMR9tsrJJd/XtJqBHfOdS5qFT7hrXdma5mJ8L6gY9Lx3Emetj9VkD5a8wskbf39+ldXdZHyi23irDwBKu5zGp8ikFMhYzJLI2hZFlij1z3i9aavipkRF9lTDWBhel31nnmqRQnzIoXivek6t
