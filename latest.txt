@@ -1,11 +1,10 @@
 Vasquez test update
-version=v0.23.1
-release=v0.23.1
-url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.23.1/Vasquez.exe
-size=2520576
-sha256=5ed859db5bad280f5cecc1a3c36f24fbb757ad1942e2c2e60350b26018eb9ccd
-note=New owl logo, in the menu and as the program icon
-note=This PC names the brand and model of each part
-note=RAM shows its part number and rated CL, when it gives one
-note=This PC shows your Windows version, and a custom Windows by name
-signature=hSTILXNz08WvY2xiAPEJi0zITrPAOa3a66h/aUWVOFsu7/eMsFb8bZnpuel9MwQrC3d8p8+iZIMf5D4VZ8Q3/0hxa8AFl5Pzu/cfg3Oy5zdZR3kOtqale0Vlq5jApGyGkGVeTskESuWuSgcCo/YZRBUWZk0m/PS85rEtT5lYupJlR8e/6vtWxZrnikG54iL7vltVfrePckkfbea4vkz291hDVEexcM1YeOc+J4wKFhaqcw464XuikUVas8GjgqJezf7gW0YccUW6idcZObilPkoIW60YQ6HSciqymIbR7+eIKzDkoN91ecqo/divE891rYg9X0YJJK8SXbaf0rstcNPsPjqzKuXDMhj4Syty2IEMX6fvsCRg4vNWQ1S49kZS1tVcb8debG8wsVGRvdGJXPZf5NYpyucSNqu4i2BOBXnAGzaPhrVGk0wjtzNkTMYhrDlaaz8fY4Q6YzayLhAaYt4yFkiSi1+2gn8J4p2SJvk621bJ/RNCZgnETc3xiaLG
+version=v0.24.0
+release=v0.24.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.24.0/Vasquez.exe
+size=2524160
+sha256=5ed62e5b13d1c4d30efc50c72c0f3319350ba6a149fa1eb5f3168d65d8a848ec
+note=Every page now shows when your PC needs a restart
+note=Restart now asks first, and waits until FiveM is closed
+note=Later hides it until you open Vasquez again
+signature=FqG12tz6Htcxnf9KURMdVzpCQha/roeKzDMxKp0urt5FnkonL/hp7rbTGo18z6yNbHu8UCzuipgPD20KoYOLzZCHG4XK+ytQFvP28/uwVt9Rhk2OZSmXPOrc+S1LyseZUQIkTsr5R8oDuTkgvWiKUI0kpDNXl2AbSSZFqX16WXLYeE5gtbeE7vE/sJGtcW1fmO7/pxkqZUaQyhMgx4qpQ6L7lgtI/tWDfEdlT6ieEiAhtQH6q6Ue8MVU7NYIja89JYiE7HOrRq4pVd+Ln7rWm2OjJS2wdy1gkvmqbHyxLTAVzY7fFXjcXF09tWta8K0mgWllC3Nr90V9K/RkjFjYhb/XfGUR3j1d3KHlELG3YQ4kl93yGXCkBhXsiUepmip/CZVyvJS2G7CO1vaHKjDxlVLxv4dKWIookKDnWtliR4wojgW2Vxld/tFp1HgMYbFCdr5wJp6C42FUKxKBKlllVMQjOaPCw1XuL6IE4LrjISv3pawgBac0H8JWaOkwch0/
