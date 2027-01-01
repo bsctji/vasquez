@@ -2,6 +2,18 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.21.0
+
+- Backups now keep everything you set in Vasquez, not only the graphics: power plan, cores, background apps, timer, FPS limit, recording, graphics, ReShade, LAN power saving, QoS, Windows fixes, theme and server address.
+- Restore shows what will change first, and backs up what you have now.
+- New: Delete, for each backup in the list. The original can't be deleted, because it can't be made again.
+- A backup is also made before Set up for me, Import and Undo all.
+- Backups from older versions still work. They hold graphics only.
+- Fixed: Benchmark said "Your FPS limit holds it back" for fights that ran faster than the limit. It now says what really held FPS back, and that the limit wasn't working.
+- Those fights count as real speed again, so the FPS limit page uses them too.
+
+v0.20.3 was a test build. Everything in it is part of v0.21.0.
+
 ## v0.20.2
 
 - New words at the top of Home: "Locked in." and, while you play, "In the zone."
