@@ -1,10 +1,11 @@
 Vasquez update
-version=0.16v
-release=v0.15.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.15.0/Vasquez.exe
-size=2420736
-sha256=d429c840f9edd8e9420f38278f975ef48968749a197ab61dc68da87f55902205
-note=The Graphics page is gone, Vasquez leaves your graphics alone
-note=Play setup can turn on Vasquez's own graphics, off by default
-note=The menu is now in three groups: Set up, Test and Care
-signature=0JjxFvTN8Znzy11Gbn+yreQNnu/jJCEFG/mRus7EPlFc0GB86fonjdzY5XZmcbadnP/FzpEACNOfHJJG8cxkBCa0H/Y2y+GfLKqbUiGDNHs/WocQMaTyqd4bFKejgMH7li9Xlr+/m+sznyY1A6cbxp22eyeNvHg1ThjsBthsHmNlog0iJxs45Tegg7JFdT23xwLEjl3EJzh4F+6kmNFYCix6E42b65vMimm7UwFIsK1MX7ZLCZm8KZPYJyF4ovfgZxmBmWzpBYpW5iPKrz0yOVqslwsornntt/yrky44km6bgcwJUjhaBNC3/XZw0QOywhvZ4yCFPKCHqSMKh+RwGnzpMZZ6KkafN/IC8z9QxTqzmEbJ0QKF2mDCuDvqgVNJE55avyxIsaUJJGuZ6rmLk1UbcofP/CKPtXP7Ad20iYl0NB4Z4GCfk8LyQ/khGbCV7odqyl0rKTT0l43MYBiq5dy8kW3JPqPnQvEdeq/ZGy5FNyRHskaHIZCHWeOn290o
+version=0.17v
+release=v0.19.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.19.0/Vasquez.exe
+size=2463744
+sha256=5bfc1c47cdebcb2d5c845591cfccd8716c0b0548791ff7a74cd5163678efd1f8
+note=New PC care page checks this PC and says what to look after
+note=New FPS limit page shows your fights and suggests a limit
+note=Benchmark can be reset, and Undo reset brings fights back
+note=Self-check finds old tweaks that can slow your PC down
+signature=1MpJ0baRJfu7P2jCJimZ6Rw4CbF9bANjV6JGmE8Relgkik5LL2i6T7UxvrQIK1KH2DnzuJrziSiyilX3/cjHthEdGsTS1PJFo4orqj61/JPb4M0v5bN5fKK7TaMUWJ7ksn56H6QEM8ZBXGLdlE1CMiqrFE9Nmj62agyq6xQFYvKMzx9b3ujGa4A//bjnaMbTNJ1rqxrBGK/TykIVTqiPuyV2/Ko9SIyYwBmo2Ts2X+4rXjZy/Tqr810/vhNHiZpXbGXcYneIjuc210tO6PTsQ3XNMkS2ZjKjW37yiM+wYiNLY+N8M934rOaEFbwQo9XfCL26xagtgzO53pTp0mCi1NczOg+Ml79xoVE8ikfnGWVGDRZ3YKRvrmNNhlsR8vIwdQuLg0U6/OaYi8s4vOh3/nshzI/IfHnzA3ZUMHwvv33Nirw+Dyr1U2UroaMymVTN1QszxrrekLfWrTer0e/528XocomdP6VKlSRreOnTF0sjWArqlpKevsOyxcR9i7Lp

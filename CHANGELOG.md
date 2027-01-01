@@ -2,6 +2,33 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.19.0
+
+- New in Benchmark: Reset. It clears every recorded fight so you can start over, and asks first.
+- The old fights are backed up on this PC. Undo reset brings them back, together with any fight you recorded since.
+- The FPS limit page and the advice on Home start counting again too. The limit you use now stays.
+- 0.08v shows this version as 0.17v, because it only knows the old numbers.
+
+v0.16.0 to v0.18.0 were test builds. Everything in them is part of v0.19.0.
+
+## v0.18.0
+
+- New PC care page. It checks this PC and says what to take care of: startup programs, drive space, the graphics driver's age, the power plan, Windows Update, the last restart and the clock. What needs care comes first, and the menu shows how many things there are.
+- It lists the programs that open with Windows, how much memory each uses now, and whether you need it: Not needed, Your choice or Keep, each with a reason.
+- It only looks. The buttons open Windows' own pages, or your graphics card maker's driver page.
+
+## v0.17.1
+
+- New FPS limit page. Your recorded fights show as a line with the limit across it. Fights that dropped below the limit get an orange dot.
+- Pick a limit directly, from No limit to 280 FPS. The one that suits your fights is marked Suggested, and limits above what your screen needs are left out.
+- The page says what the NVIDIA driver really has now, and when you need to press Apply.
+- The letter grades F to S are gone.
+
+## v0.16.0
+
+- New in Self-check: Old tweaks. It looks for six values that tweak packs leave behind and that can slow a PC down: GPU preemption, NVIDIA clocks, CPU idle, the Windows clock, the network limit and sound priority.
+- It only looks. Vasquez doesn't change or remove any of them. Copy result includes what it found.
+
 ## v0.15.0
 
 - The Graphics page and its levels are gone. Set up for me, Import and Undo all no longer change graphics you set yourself.
