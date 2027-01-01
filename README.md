@@ -2,7 +2,7 @@
 
 A Windows tuning app for FiveM Legacy.
 
-**[Download Vasquez v0.21.0](https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.21.0/Vasquez-v0.21.0.zip)**
+**[Download Vasquez v0.22.0](https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.22.0/Vasquez-v0.22.0.zip)**
 
 1. Open the zip and move `Vasquez.exe` to your Desktop.
 2. Open it. If Windows shows a blue SmartScreen window, that is because the app has no paid code signing certificate.
@@ -15,9 +15,9 @@ ReShade can crash FiveM, and some servers don't allow it.
 
 What changed in each version is in the [changelog](CHANGELOG.md).
 
-SHA-256 of `Vasquez.exe` v0.21.0:
+SHA-256 of `Vasquez.exe` v0.22.0:
 
-    e111e83fe029a214b3ebbf19f8ab8bb3bb4efcda11cc91ac2dac0e3b05d06ef9
+    6843369886a38052fee70b8fc9924d717b63f00ec8826787acc4b62a67c5236f
 
 Vasquez is not made by or connected with Cfx.re, Rockstar Games, NVIDIA, Intel or ReShade.
 It includes NVIDIA Profile Inspector and PresentMon. Their licences are in [licenses](licenses).

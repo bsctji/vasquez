@@ -2,6 +2,12 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.22.0
+
+- New: a Test builds switch. Press the version number at the top left to find it. It is off unless you turn it on.
+- With it on, Vasquez also offers versions that aren't out for everyone yet. You still get every normal version.
+- Turned off again, you keep the version you have until a newer one is out for everyone.
+
 ## v0.21.0
 
 - Backups now keep everything you set in Vasquez, not only the graphics: power plan, cores, background apps, timer, FPS limit, recording, graphics, ReShade, LAN power saving, QoS, Windows fixes, theme and server address.

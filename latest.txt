@@ -1,11 +1,9 @@
 Vasquez update
-version=0.19v
-release=v0.21.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.21.0/Vasquez.exe
-size=2490368
-sha256=e111e83fe029a214b3ebbf19f8ab8bb3bb4efcda11cc91ac2dac0e3b05d06ef9
-note=Backups now keep every setting, not only the graphics
-note=Restore shows what will change before it changes anything
-note=New Delete button for each backup
-note=Benchmark no longer blames an FPS limit that wasn't working
-signature=eSaIq0Ucg+TUxPCzicljpvO8IpAKCHXWrGHbdXNh5AEfENtaHR97xH69xzUpNJcXBFiCWEujp0XKjd4qulh53Y+l/h46ZtqAw/h7kITxJocJYHYrNKx0whhrVKV2/tQqn7Xju1mkpHdZevIKyjVhN3woLZFmSA4Z1mJZHJpw0gDi5eRyug+C+N/wYbNMHvzm+ZoAdkS0G7SDKJEghkqwmgZjGUhJCvXepJM937IxlZrdvQNmrlsuilKKsW+dcR5PGpNJP9yA/w4RuWow1v89YezMO0Mfq92yMfM2XLpwlHa0Rl+xt0+U+9aiyQSIrN+ycv4FwLUz0fRrCIn46JEjbCNTQbXkp111eTWnG0F5bWBuA4kxOrggWp8A93k1hoOfG76m0R43YxShN9etQUJ2HFesBo+xzwM3+XYFqfQdUg0MIflSJjVCRRVsA5PQQiHZf0Tq66v5Xya24Dp34iK+J3PEUrGwHEUFDIbZrxj5przp263Fwhp7Dr08r0fHaMyi
+version=0.20v
+release=v0.22.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.22.0/Vasquez.exe
+size=2491904
+sha256=6843369886a38052fee70b8fc9924d717b63f00ec8826787acc4b62a67c5236f
+note=New: a Test builds switch, press the version number to find it
+note=It is off. Turn it on to get new versions early
+signature=aLraSxGEzsX8nxT3GHJe5KHq179UZu7G5YZIJJUwVO7SmLYyCIQZzVBbDFUSlwl72jlxHrpWPIHZIEkg5hNMA3Qhxqnjl+DQIJLnReBKe01CwPqGtaE422jrY+/DwaMV8Bc94EPLAuM+du7JYLjQ9pl9QlZaFfCzX/cO31qZn5uSe+HZagzKYIa6kE/JPWe7bMww/ZxIMe3h85POlsVEKjMyvRjvHx4rkuQAKMAmA6koYUxFElFoAgeBdmBdjFFXnN2chNyDpidsbkbWfm6MtRlH+pfB6qE30C+L1qvin+NxTd/E+fPer2/2PWciO6H+6oxQd7LFdKbD/NekH+tBswCE35D7XJup8KcSoQ+ueireQmRCFYSysZaUR/5RIQdPJqhlXW2LOi/eX1/N92WIpoo97LTM0Dg0YPNXxkZhE8W6owP6KwCHwPV+twHJjBpY6cTdb8rdhQ+LAxxmRACUuvhE9zJ6jHBJ33iTcPia64EfRuOvhwVGGgCmaWOr6jOd
