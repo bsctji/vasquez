@@ -1,10 +1,10 @@
 Vasquez update
-version=0.14v
-release=v0.14.1
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.14.1/Vasquez.exe
-size=2433536
-sha256=babde8a43650a6d47a314712cf4e3ee807010d054e3920e8aa0402e4d1ca3489
-note=New ReShade page installs ReShade 6.4.1 into FiveM with one press
-note=Remove and Undo all bring back what you had before
-note=Timer shows if Windows really uses the setting you picked
-signature=iH3mdSPeawLsLfYLLTIzt7t5pqCyxHMKlXE8W8M9wYxvUsCAuKfVOgBtD7moIE7a+0vpUMcBoVZ4IrMzrxhoPDkmanXW1a3Jbn2E+kUea0DODmOqSK50PGGUoQqcbOpEtCeMzqKgmqeN7a4/tLlDd8dn9FQ9dPMmKwGqpqb8LwmEBiz/NT13Zaj0y8UkWN78Wvh6N7P/AMAmd325uUUaswcQn4HKFCgORZhOoCeEVCFfWMb0RzcUUqMXKaQnUVmwAMo4EnWr7GRCB7W1jQDWDQnijpd98yzINWwRK2Lw4rJLGaz/TfC3ihKwoowq+oNeSOIKiIEiOJfTqNVNluxlHVYKwDDT4XvLF04DqwhlWHsmCmkS8VMrtUG5zJpz5nh6UFlN0Luqvf203PNvuaetWCmB6Y6qGqtVq+FS9ZrP9UqezeX7jx3rhlQn1rnmNMdWQfkkmLKB37rUE7XH9TYC+IMTDqmlm9xmeDiZVic7d5/noo5WkagzPMZbucfLPyrj
+version=0.16v
+release=v0.15.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.15.0/Vasquez.exe
+size=2420736
+sha256=d429c840f9edd8e9420f38278f975ef48968749a197ab61dc68da87f55902205
+note=The Graphics page is gone, Vasquez leaves your graphics alone
+note=Play setup can turn on Vasquez's own graphics, off by default
+note=The menu is now in three groups: Set up, Test and Care
+signature=0JjxFvTN8Znzy11Gbn+yreQNnu/jJCEFG/mRus7EPlFc0GB86fonjdzY5XZmcbadnP/FzpEACNOfHJJG8cxkBCa0H/Y2y+GfLKqbUiGDNHs/WocQMaTyqd4bFKejgMH7li9Xlr+/m+sznyY1A6cbxp22eyeNvHg1ThjsBthsHmNlog0iJxs45Tegg7JFdT23xwLEjl3EJzh4F+6kmNFYCix6E42b65vMimm7UwFIsK1MX7ZLCZm8KZPYJyF4ovfgZxmBmWzpBYpW5iPKrz0yOVqslwsornntt/yrky44km6bgcwJUjhaBNC3/XZw0QOywhvZ4yCFPKCHqSMKh+RwGnzpMZZ6KkafN/IC8z9QxTqzmEbJ0QKF2mDCuDvqgVNJE55avyxIsaUJJGuZ6rmLk1UbcofP/CKPtXP7Ad20iYl0NB4Z4GCfk8LyQ/khGbCV7odqyl0rKTT0l43MYBiq5dy8kW3JPqPnQvEdeq/ZGy5FNyRHskaHIZCHWeOn290o

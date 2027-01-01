@@ -2,6 +2,18 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.15.0
+
+- The Graphics page and its levels are gone. Set up for me, Import and Undo all no longer change graphics you set yourself.
+- New in Play setup: Use Vasquez's graphics. Light settings made for FPS, off by default. Turning it off brings your own graphics back. Your resolution, screen mode and VSync stay.
+- If you used a graphics level before, it stays as it is. Undo all or the Backups page brings back your original.
+- The menu has new groups. Set up: Play setup, ReShade, FPS limit, Timer. Test: Benchmark, Network, Self-check. Care: Tools, Backups.
+- Home has a Record fights switch in place of Graphics.
+- The outline around the chosen menu row is no longer cut off.
+- 0.08v shows this version as 0.16v, because it only knows the old numbers.
+
+v0.14.2 was a test build. Everything in it is part of v0.15.0.
+
 ## v0.14.1
 
 - Timer now shows two numbers side by side: the timer Windows is using right now, and how long a 1 ms wait really takes. Each says what is normal.
