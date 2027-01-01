@@ -2,6 +2,23 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.20.2
+
+- New words at the top of Home: "Locked in." and, while you play, "In the zone."
+
+v0.20.0 and v0.20.1 were test builds. Everything in them is part of v0.20.2.
+
+## v0.20.1
+
+- Home no longer counts the settings that are on. The line under the title only shows when nothing is on yet, and while you play.
+
+## v0.20.0
+
+- New in Play setup: a list of the power plans on this PC. Pick any of them for FiveM, and yours comes back when the game closes.
+- The plan that fits this PC is marked Recommended. Plans known to slow games down say why.
+- Set up for me picks the recommended plan, and keeps a plan you chose yourself unless it is known to slow games down.
+- The FiveM plan leaves core parking to Windows on CPUs with fast and small cores.
+
 ## v0.19.0
 
 - New in Benchmark: Reset. It clears every recorded fight so you can start over, and asks first.

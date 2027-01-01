@@ -1,11 +1,11 @@
 Vasquez update
-version=0.17v
-release=v0.19.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.19.0/Vasquez.exe
-size=2463744
-sha256=5bfc1c47cdebcb2d5c845591cfccd8716c0b0548791ff7a74cd5163678efd1f8
-note=New PC care page checks this PC and says what to look after
-note=New FPS limit page shows your fights and suggests a limit
-note=Benchmark can be reset, and Undo reset brings fights back
-note=Self-check finds old tweaks that can slow your PC down
-signature=1MpJ0baRJfu7P2jCJimZ6Rw4CbF9bANjV6JGmE8Relgkik5LL2i6T7UxvrQIK1KH2DnzuJrziSiyilX3/cjHthEdGsTS1PJFo4orqj61/JPb4M0v5bN5fKK7TaMUWJ7ksn56H6QEM8ZBXGLdlE1CMiqrFE9Nmj62agyq6xQFYvKMzx9b3ujGa4A//bjnaMbTNJ1rqxrBGK/TykIVTqiPuyV2/Ko9SIyYwBmo2Ts2X+4rXjZy/Tqr810/vhNHiZpXbGXcYneIjuc210tO6PTsQ3XNMkS2ZjKjW37yiM+wYiNLY+N8M934rOaEFbwQo9XfCL26xagtgzO53pTp0mCi1NczOg+Ml79xoVE8ikfnGWVGDRZ3YKRvrmNNhlsR8vIwdQuLg0U6/OaYi8s4vOh3/nshzI/IfHnzA3ZUMHwvv33Nirw+Dyr1U2UroaMymVTN1QszxrrekLfWrTer0e/528XocomdP6VKlSRreOnTF0sjWArqlpKevsOyxcR9i7Lp
+version=0.18v
+release=v0.20.2
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.20.2/Vasquez.exe
+size=2477568
+sha256=7f364710abd808674d849bb84720309d71b95a8693a92a54228a9b9de89b9237
+note=Play setup lists the power plans on your PC to pick from
+note=The plan that fits your PC is marked Recommended
+note=Plans known to slow games down say why
+note=Cleaner Home page with a new title
+signature=hYnsomgTE0VF/n5tCbXgPyVVnKEy+0Z39kO9S2S8YidzKi8peuuBBubw3CqpQC8uSjqKHvFFSl1FPn0jlSfMb8IaDHh++Xw3Irfk4NwTm1G/WAC8/KQ3UoStv1qUNWWM0IwJMO8DCYjXg0OJB2aCuGdlBDQwyn4d6hD0YduVMN3MnFNNcEvze/z7rhzzk3hSpi0TjniGWrazdW3vh0NhO3N7ySDp8HhkitTbze0RGCGaZEEvimGzN8xorDgf3w+ZOfQzmEPRWG7qqgVKSr2zgNqsT4p8ZIHAbTXUTuu0WlTX1pwvRPfSQvnCWAUIZMC7zkSmq60mEVK8beMmTHfiP10srxePYNFSctq821IlVhzXxSiIco7FjF7wmEX9CsMnDMtBcq6TIcsPt1vwsoYBCXuGavoILVBRgrjD6VjT1IbYxLjhklzs+05FIX3LdLbHT4q/7wnKufAcP6jwyxkpOJBnz/JNxXgKy7h1lmH9bPdYgh51EJRPg3khzoa3YY9X
