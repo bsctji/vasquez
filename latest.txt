@@ -1,0 +1,9 @@
+Vasquez test update
+version=v0.22.0
+release=v0.22.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.22.0/Vasquez.exe
+size=2491904
+sha256=6843369886a38052fee70b8fc9924d717b63f00ec8826787acc4b62a67c5236f
+note=New: a Test builds switch in this window
+note=With it on, you get new versions early, inside Vasquez
+signature=vdFUND/DuEZHr7DYK11ImrDs1ouNcs9klDcOT21oKiOf/f4pkyZMjUyIXYcWOybjhqYSIXGIhYRUATl7TaCNZHJmM47Flq5KdZuqgLX4X2q5qtB70yS9pGV4ZBe54+aiiKvy0Co5JXnPIUg0kQYA1XefPjg8JK5hOodaDFG+zkUenYSLtRJXkT41Ci8lp04CXpF3Z5JlI008ZH62mT5f3ZgAg5qvQ/LxQCMLszDmVHVa4dyawIIuUk5AWma/WkCvtgzgeK7SJ7MTr4Qmc43oHTn7LpK5cW4pGKjmyraWo9qES8HnB2orvq/09R6GZNSI0ZpCHNteUUK1Z2lWVpU8x1Jb4JkZQAlVhI4qB7sXYS+M4GpUJB+GUBFlEb7YP+3V7i3YBdd73kDkbCX5pUtUiArOgMca2x6a9tWeDNv+udeIPT1IbZlSzJk9XR43o6Z+99Vmoo5qFuyGHt3EFht7ltV3A0ld4LJnTDHeB7c3gZNVHjYm9Z4hnpBCcx/j3WAA
