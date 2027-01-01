@@ -2,6 +2,25 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.14.1
+
+- Timer now shows two numbers side by side: the timer Windows is using right now, and how long a 1 ms wait really takes. Each says what is normal.
+- It warns you if Windows isn't using the setting you picked, and tells you if your PC was already precise with the timer off.
+- 0.08v shows this version as 0.14v, because it only knows the old numbers.
+
+## v0.14.0
+
+- New ReShade page. One press downloads ReShade 6.4.1 from reshade.me with the standard and SweetFX effects, puts it into FiveM and accepts FiveM's crash warning for your PC.
+- If you already have another ReShade, it is kept. Remove and Undo all bring it back. Your presets and ReShade settings stay.
+- 0.08v shows this version as 0.13v, because it only knows the old numbers.
+
+## v0.13.1
+
+- See causes shows the highest CPU, RAM, graphics memory and drive use of the fight, and says what couldn't be read.
+- Before and after shows the fights you already have, even before you press Set up for me.
+- Above 300 FPS, a graphics card that never rests is no longer called balanced with the CPU.
+- 0.08v shows this version as 0.12v, because it only knows the old numbers.
+
 ## v0.13.0
 
 - New Tools page. The mouse test shows how often your mouse reports. FiveM loses FPS with 4000 and 8000 Hz mice.
