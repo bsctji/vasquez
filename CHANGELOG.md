@@ -2,6 +2,28 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.27.0
+
+- New on Home: Share code. It turns your settings into one short line to paste in a chat, such as VQZ-20GB-WFF9-QNY4-5NJ3.
+- Paste a friend's code in the same window. You see what it changes first, and your own settings are backed up before anything is applied.
+- The code holds the settings itself, so it needs no account and no server. It carries the power plan, CPU cores, Timer, FPS limit and Record fights.
+- The FPS limit is only used on a PC with the same CPU and graphics card. Background apps aren't in the code.
+- A mistyped or cut code is refused and changes nothing.
+- A Thai manual with pictures is on the GitHub page.
+
+## v0.26.0
+
+- New on Benchmark: Test. Name the places you test in and put them in order. Each round you record takes the next place, and only rounds from the same place are compared.
+- Rounds with different mods in FiveM's folder are never compared with each other. Mods that a server sends can't be seen.
+- A dot for each round shows how much your results swing, and each place gets its own answer.
+- Switch the power plan and the Timer on that page, also while FiveM runs. A round in which a setting changed isn't saved.
+- Real fights have a side of their own, with your last six. They no longer decide whether a setting helps, and test rounds don't change your FPS limit.
+
+## v0.25.1
+
+- Fixed: when one part of Undo all failed, or you declined a Windows permission, the parts after it were skipped. Now each part runs on its own.
+- If something is left, a list shows what worked and what didn't. Press Undo all again to retry only what is left.
+
 ## v0.25.0
 
 - New on Network: Auto-Tuning. Tweak packs often turn this Windows setting off, which makes downloads slow. Vasquez finds it and turns it back on. It doesn't change your ping.

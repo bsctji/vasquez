@@ -1,12 +1,12 @@
 Vasquez update
-version=0.21v
-release=v0.25.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.25.0/Vasquez.exe
-size=2545152
-sha256=9269533b55a5ef47c3a60454cab3597a7e5579544ef07b40901a8ba6c84c6a30
-note=Network finds slow downloads caused by a tweak and fixes them
-note=New load test: does a full line raise your ping, and where
-note=This PC names the brand and model of each part
-note=Every page shows when your PC needs a restart
-note=New owl logo
-signature=liiqm+JvsqOdI8cS8SXnaWQ9nyih3yV0I1egFjk92hq4BAw4nhZWArzHd+hczOCDsKGGikGUi+1KJgWiQ85HKiUPKmyKkFx7M2mfIR66sOGSBDXBShIIzXtATHqxejGuuBKcGsf4pE5vktJtuPvqhzlSJbQhoACfc3aoel5VvXrQclesrcvqgIz4pdCgZB2GN+2gS5oB9V35jjlliPFQLH6YwxxKZ44M5kWHzNIS5vh+cz8tqtQka6FPnLG+nCd6IOXkUUfMt1YI9D2tb6F/BrVFve6ub4PjN2wcj0cJQfUcwMPfCmPSJ0PtrQs5seZ2cNRpcIrdykSmruHX0Xjrv8giTgNEw8aNy859gPWfX+4JFziLy0w/wi8qz0ncD5X0U1kjuQE8Wc+2yx7uRojtJFAb4yYa1K4/Jo86PSHnowaLCW6OUFWvndvsddQja/WN1+xggdUn5xHhbLDhbKEv/U9QYtLJQ1zG+CpWGCkvanR2ignBQdaVnwbgz49686+f
+version=0.22v
+release=v0.27.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.27.0/Vasquez.exe
+size=2581504
+sha256=e38a9f4fec53bcc4d8aff909b5486a4910bc8d91469e041a374629893a1dba21
+note=New on Home: Share code. Send your settings as one short line
+note=New on Benchmark: Test the places you name and compare settings
+note=Switch the power plan and Timer while you play a test
+note=Undo all keeps going when one part fails, and retries the rest
+note=Thai manual with pictures on the GitHub page
+signature=mXRCjOD83mu/8zoNZnO1SH30zqrA7AqVgz4JiAbeixoaELEi+/HBDeS/G5ebMlJbYkEep3kYkQcHOAvAVADCiztPR9Z+CV1yTacdnxZ1TiTuuCWZo0V08ElXoyUtuyVIOjlGgTVtzW7vJ4Qh92J/wqL7jWufrh9BhNxyDRxxmp6lIGbmOL6swz/XDjVy6eahEjNICsJtuovwbVgI9lOSZqn2P+mNppvg9pSMKDhQqnJ2FZ+AJ4hU4qhdW3of+vyBGOWW2gy/RNeG2hKe8JBSZICK/I6Yt131ob+dydTub4mNXjRYfQZ2UYMiZrmNi73dYKrM4pD4ZuYqA8PkvaNONa+gAUrrAUtVlTM2AGItDeelQrV1EWxh4RtcEqpTnf1ig8W5eWTPVQVOAC3iwzLu13qDwxj/LRpgTHFKqPa9XFS88UNN8d0DyX2uE2+S1fGz11Lc7KqDV6+/B9JPyFrhbWYxx179sIdN3DFnOMVwGNB1vFJnpQvrbz8nLPe43IJE
