@@ -1,9 +1,12 @@
 Vasquez update
-version=0.20v
-release=v0.22.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.22.0/Vasquez.exe
-size=2491904
-sha256=6843369886a38052fee70b8fc9924d717b63f00ec8826787acc4b62a67c5236f
-note=New: a Test builds switch, press the version number to find it
-note=It is off. Turn it on to get new versions early
-signature=aLraSxGEzsX8nxT3GHJe5KHq179UZu7G5YZIJJUwVO7SmLYyCIQZzVBbDFUSlwl72jlxHrpWPIHZIEkg5hNMA3Qhxqnjl+DQIJLnReBKe01CwPqGtaE422jrY+/DwaMV8Bc94EPLAuM+du7JYLjQ9pl9QlZaFfCzX/cO31qZn5uSe+HZagzKYIa6kE/JPWe7bMww/ZxIMe3h85POlsVEKjMyvRjvHx4rkuQAKMAmA6koYUxFElFoAgeBdmBdjFFXnN2chNyDpidsbkbWfm6MtRlH+pfB6qE30C+L1qvin+NxTd/E+fPer2/2PWciO6H+6oxQd7LFdKbD/NekH+tBswCE35D7XJup8KcSoQ+ueireQmRCFYSysZaUR/5RIQdPJqhlXW2LOi/eX1/N92WIpoo97LTM0Dg0YPNXxkZhE8W6owP6KwCHwPV+twHJjBpY6cTdb8rdhQ+LAxxmRACUuvhE9zJ6jHBJ33iTcPia64EfRuOvhwVGGgCmaWOr6jOd
+version=0.21v
+release=v0.25.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/main/releases/v0.25.0/Vasquez.exe
+size=2545152
+sha256=9269533b55a5ef47c3a60454cab3597a7e5579544ef07b40901a8ba6c84c6a30
+note=Network finds slow downloads caused by a tweak and fixes them
+note=New load test: does a full line raise your ping, and where
+note=This PC names the brand and model of each part
+note=Every page shows when your PC needs a restart
+note=New owl logo
+signature=liiqm+JvsqOdI8cS8SXnaWQ9nyih3yV0I1egFjk92hq4BAw4nhZWArzHd+hczOCDsKGGikGUi+1KJgWiQ85HKiUPKmyKkFx7M2mfIR66sOGSBDXBShIIzXtATHqxejGuuBKcGsf4pE5vktJtuPvqhzlSJbQhoACfc3aoel5VvXrQclesrcvqgIz4pdCgZB2GN+2gS5oB9V35jjlliPFQLH6YwxxKZ44M5kWHzNIS5vh+cz8tqtQka6FPnLG+nCd6IOXkUUfMt1YI9D2tb6F/BrVFve6ub4PjN2wcj0cJQfUcwMPfCmPSJ0PtrQs5seZ2cNRpcIrdykSmruHX0Xjrv8giTgNEw8aNy859gPWfX+4JFziLy0w/wi8qz0ncD5X0U1kjuQE8Wc+2yx7uRojtJFAb4yYa1K4/Jo86PSHnowaLCW6OUFWvndvsddQja/WN1+xggdUn5xHhbLDhbKEv/U9QYtLJQ1zG+CpWGCkvanR2ignBQdaVnwbgz49686+f

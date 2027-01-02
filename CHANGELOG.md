@@ -2,6 +2,30 @@
 
 From v0.9.0 on, versions are numbered [major.minor.patch](https://semver.org): new features raise the middle number, fixes raise the last one.
 
+## v0.25.0
+
+- New on Network: Auto-Tuning. Tweak packs often turn this Windows setting off, which makes downloads slow. Vasquez finds it and turns it back on. It doesn't change your ping.
+- Undo, Undo all and Backups cover it, and Self-check lists it under Old tweaks.
+- New on Network: Load test. It compares your ping on an idle line, while downloading and while uploading, then says whether the delay comes from your Wi-Fi or cable, your internet line or the server, and whether QoS is worth a try.
+- The load test fills your line for about 14 seconds and uses real data, up to 2 GB on a 1 Gbps line. It asks first.
+
+## v0.24.0
+
+- New: a notice along the bottom of every page when your PC needs a restart, for the Timer or for Windows Update.
+- Restart now asks first, and doesn't restart while FiveM is open. Windows still warns you about unsaved work.
+- Later hides the notice until you open Vasquez again, unless something new needs a restart.
+
+## v0.23.1
+
+- New logo: an owl in black and red, for the program icon and the top left of the menu.
+
+## v0.23.0
+
+- This PC now names the brand and model of each part: graphics card, RAM, motherboard, screen, drive with FiveM and network card.
+- RAM also shows its part number, the number of sticks and the rated CL, when the part number gives it. This is what the RAM is sold as, not a live reading.
+- New: your Windows version, with the name of a custom Windows such as AtlasOS, ReviOS or Ghost Spectre when it left its name behind.
+- What can't be read for sure is left out.
+
 ## v0.22.0
 
 - New: a Test builds switch. Press the version number at the top left to find it. It is off unless you turn it on.
