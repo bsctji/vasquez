@@ -1,10 +1,10 @@
 Vasquez test update
-version=v0.24.0
-release=v0.24.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.24.0/Vasquez.exe
-size=2524160
-sha256=5ed62e5b13d1c4d30efc50c72c0f3319350ba6a149fa1eb5f3168d65d8a848ec
-note=Every page now shows when your PC needs a restart
-note=Restart now asks first, and waits until FiveM is closed
-note=Later hides it until you open Vasquez again
-signature=FqG12tz6Htcxnf9KURMdVzpCQha/roeKzDMxKp0urt5FnkonL/hp7rbTGo18z6yNbHu8UCzuipgPD20KoYOLzZCHG4XK+ytQFvP28/uwVt9Rhk2OZSmXPOrc+S1LyseZUQIkTsr5R8oDuTkgvWiKUI0kpDNXl2AbSSZFqX16WXLYeE5gtbeE7vE/sJGtcW1fmO7/pxkqZUaQyhMgx4qpQ6L7lgtI/tWDfEdlT6ieEiAhtQH6q6Ue8MVU7NYIja89JYiE7HOrRq4pVd+Ln7rWm2OjJS2wdy1gkvmqbHyxLTAVzY7fFXjcXF09tWta8K0mgWllC3Nr90V9K/RkjFjYhb/XfGUR3j1d3KHlELG3YQ4kl93yGXCkBhXsiUepmip/CZVyvJS2G7CO1vaHKjDxlVLxv4dKWIookKDnWtliR4wojgW2Vxld/tFp1HgMYbFCdr5wJp6C42FUKxKBKlllVMQjOaPCw1XuL6IE4LrjISv3pawgBac0H8JWaOkwch0/
+version=v0.25.0
+release=v0.25.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.25.0/Vasquez.exe
+size=2545152
+sha256=9269533b55a5ef47c3a60454cab3597a7e5579544ef07b40901a8ba6c84c6a30
+note=Network finds slow downloads caused by a tweak and fixes them
+note=New load test: what a full line does to your ping
+note=It says if it is Wi-Fi, your line or the server, and if QoS helps
+signature=WYjaJmvsZNZH2k0GRDKrg/SnztGhOQcOZENexafImEBp2LzSlpWRFZKaj6JB5q3jUjhokyBSPgyZga2kEWsRcIV4MppXAZSa6vPk3Ttw1Nw8fNplgwXnVaTjeDw3HU59WdtuG8LhSyRp/uBUPpCwoLxf4SZxQmI0ICjw5AU1Ob5F4migWP9r1HCGPsOEzTCksysfpQMcuKEw/YqwkIL+GBobl7Vzm2Vvp93mkVlUsN37S9Hlg85qkCWid+4z3VtY4nPgg5vGuFFmtHt58lMFTTq0RS3Wmk3fFLL0wWSkMQrTFxu8IIrliDGN7x1CgmOHzTo32yUr7Z7VlVNPnur7AevwkdcVMwBsDP+BC8cM2R6rI6GktIeU0ezJvmjozo+lf2aVXoe4yaMLqPbPek/a7xXmzBVQPUkFCOFHnxqvamwFUD1loatiDxcSc5sWrKOUeR2uG6DPuVd/gbFpdE0d0dZRT43MK+XM7Js1JGtMDERwwRXqwS1pKHWblbitilVf
