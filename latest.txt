@@ -1,10 +1,10 @@
 Vasquez test update
-version=v0.26.0
-release=v0.26.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.26.0/Vasquez.exe
-size=2572800
-sha256=2b64ce2ac8f2883e1327128fdc6403541983f6ae403ae594fd3fa16034f71124
-note=New on Benchmark: Test. Name your places, compare like with like
-note=Switch the power plan and Timer there while FiveM runs
-note=Real fights are kept apart from test rounds
-signature=JZnCfwgupU2xVjWJkwW8ND9Vqf6LjtjFz0BFhhxUhyLQYLbESlmh/MosEKIalMVdvoZoXhHtrBAOsdFkKq1xe+nfQTia4SOk9vAvZ8W9WKhIcvuta5OE+CnVQ/B2DCXKCJ6OmOK5gYSmVMEdWBSlQgenqk7WmzraGuw7/oxSIjjYM9nAJ1ewwuHGD8PtrGtlsHMNK3dPHTrzUnX0xq7vxoyMKGocV8aTD+KaquVI8m3yX9c9FyCYQBejXU+HRDIiExarjoiR3/Loe0xXpUL1lkhzFVmdFp3OM4TAJ3bqCcMSuJJ5BaUvcxr5oiyFxokUYXL5xjF1mTM6yfIE35ZLeem7pya9ZLXEkAPnG8GGbfX+2odI9qGCU9aAtX7xsTu1u5mVy5RJlxHPf5wkb3ELkcvyjrNagzTaThT/VPJG2KJzLz3VmxtZofeznHHN99RpwFzvZWUIf6DTUo78158SYZRyBCxEiAy2DPAxJblpPJidDb7Gc0p0lUmKIfF/lDz4
+version=v0.27.0
+release=v0.27.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.27.0/Vasquez.exe
+size=2581504
+sha256=e38a9f4fec53bcc4d8aff909b5486a4910bc8d91469e041a374629893a1dba21
+note=New on Home: Share code. Send your settings as one short line
+note=Paste a friend's code and see what changes before you apply it
+note=Codes work offline and hold nothing personal
+signature=yWFfMt2DtvN39eFUpO7d8yGPtEVkjNRa7VoxKnKBCxZrjS8zIP5nfTkeZ3qw10mq9/5a+qCcO2HJMJZfbrdJcvtYSBuLb5F9zVFSPxXo/NrpJYzbj4lE4+/xpx+iEsIs+5hOHV1AsfO5KZ/Yn5AcTp6AzmQ0Y1w4BuJ5zeILkPbBljsaVYDJ6i3+0rEW05jagjvKtwt+Yr7D36B0FHRn8pGsx92tyfAH5+vf4YDSmDSt4NYYoi26sthI+os2tMta3x11DegPuWHyo1rxXaK4thmc4SDTCanAOPdS6KBp/KSRiFUWHatrdVMILzyjn9BcwW2Kl76xyrEJDuFN8XtmMgA10jUM/RzgD+g7GtiVQITFimZI2KrihhQCncVt178QbRuLRHJSQdH/aozPQAgrwmHHov0uVsrfbwfysxsA1YP5TLjjzGtrN8F4uSBdz2kBsHaDHfa0iMOvlP688GFk3LY3LeBEa2mU5H5qLOqn2hc5GpYTrYtqW7nJ9Z3dbPV2
