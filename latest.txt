@@ -1,9 +1,10 @@
 Vasquez test update
-version=v0.25.1
-release=v0.25.1
-url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.25.1/Vasquez.exe
-size=2546688
-sha256=93df6c9ef7bfa1553ddebf06ee2f16e21d83e21850f66c29eee3a3b25d074fb0
-note=Undo all: one part that fails doesn't stop the rest any more
-note=If something is left, a list says what. Press Undo all again
-signature=lGLuWswNjsklOGanC+KDhtKuvaiXLsIOGIJczMtFcJEFCsLoaChqdpdHQKD/COuej5whIwJyCYwGtmQ3ja8418/jmRJmd3u2O6uHSL9YH8EPwKL31sB68vCWTU2+XB14idGBJx95IsLhWIsSarWANV94poucln7CdM8/Bu3+izYqJNmUEZSSBwZecFHTmcIRDne80w/KGTV6CVGNAbvUHer9E6UcYBs7B3R1lahROM/niLCXzQSVwTduu07+fA0o07hkHVoOwdW9cmWcvukr1uShLyWd+Ym22/Yp0rzJTz7N9S+44Mj69MJXbDG0440uH83b0PcQALNjQfQjrgvcj5LA6FHjmd8+McfDqfVXtkvTLYdgjfP1vQfcqJwhDTXWnNNEmc/QWSq9+4J3D1fufeo/LYH6KR6X4JvzCGJbZ7+2q5B4p41ZwKErxbEAnWhV3GY/kdAJmplL8JvdIRUHIf/Eb9p4QYYv0sLlnHW6DEADr0X/9e9vOgVPuMSq3gAZ
+version=v0.26.0
+release=v0.26.0
+url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.26.0/Vasquez.exe
+size=2572800
+sha256=2b64ce2ac8f2883e1327128fdc6403541983f6ae403ae594fd3fa16034f71124
+note=New on Benchmark: Test. Name your places, compare like with like
+note=Switch the power plan and Timer there while FiveM runs
+note=Real fights are kept apart from test rounds
+signature=JZnCfwgupU2xVjWJkwW8ND9Vqf6LjtjFz0BFhhxUhyLQYLbESlmh/MosEKIalMVdvoZoXhHtrBAOsdFkKq1xe+nfQTia4SOk9vAvZ8W9WKhIcvuta5OE+CnVQ/B2DCXKCJ6OmOK5gYSmVMEdWBSlQgenqk7WmzraGuw7/oxSIjjYM9nAJ1ewwuHGD8PtrGtlsHMNK3dPHTrzUnX0xq7vxoyMKGocV8aTD+KaquVI8m3yX9c9FyCYQBejXU+HRDIiExarjoiR3/Loe0xXpUL1lkhzFVmdFp3OM4TAJ3bqCcMSuJJ5BaUvcxr5oiyFxokUYXL5xjF1mTM6yfIE35ZLeem7pya9ZLXEkAPnG8GGbfX+2odI9qGCU9aAtX7xsTu1u5mVy5RJlxHPf5wkb3ELkcvyjrNagzTaThT/VPJG2KJzLz3VmxtZofeznHHN99RpwFzvZWUIf6DTUo78158SYZRyBCxEiAy2DPAxJblpPJidDb7Gc0p0lUmKIfF/lDz4
