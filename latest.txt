@@ -1,10 +1,9 @@
 Vasquez test update
-version=v0.25.0
-release=v0.25.0
-url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.25.0/Vasquez.exe
-size=2545152
-sha256=9269533b55a5ef47c3a60454cab3597a7e5579544ef07b40901a8ba6c84c6a30
-note=Network finds slow downloads caused by a tweak and fixes them
-note=New load test: what a full line does to your ping
-note=It says if it is Wi-Fi, your line or the server, and if QoS helps
-signature=WYjaJmvsZNZH2k0GRDKrg/SnztGhOQcOZENexafImEBp2LzSlpWRFZKaj6JB5q3jUjhokyBSPgyZga2kEWsRcIV4MppXAZSa6vPk3Ttw1Nw8fNplgwXnVaTjeDw3HU59WdtuG8LhSyRp/uBUPpCwoLxf4SZxQmI0ICjw5AU1Ob5F4migWP9r1HCGPsOEzTCksysfpQMcuKEw/YqwkIL+GBobl7Vzm2Vvp93mkVlUsN37S9Hlg85qkCWid+4z3VtY4nPgg5vGuFFmtHt58lMFTTq0RS3Wmk3fFLL0wWSkMQrTFxu8IIrliDGN7x1CgmOHzTo32yUr7Z7VlVNPnur7AevwkdcVMwBsDP+BC8cM2R6rI6GktIeU0ezJvmjozo+lf2aVXoe4yaMLqPbPek/a7xXmzBVQPUkFCOFHnxqvamwFUD1loatiDxcSc5sWrKOUeR2uG6DPuVd/gbFpdE0d0dZRT43MK+XM7Js1JGtMDERwwRXqwS1pKHWblbitilVf
+version=v0.25.1
+release=v0.25.1
+url=https://raw.githubusercontent.com/bsctji/vasquez/test/v0.25.1/Vasquez.exe
+size=2546688
+sha256=93df6c9ef7bfa1553ddebf06ee2f16e21d83e21850f66c29eee3a3b25d074fb0
+note=Undo all: one part that fails doesn't stop the rest any more
+note=If something is left, a list says what. Press Undo all again
+signature=lGLuWswNjsklOGanC+KDhtKuvaiXLsIOGIJczMtFcJEFCsLoaChqdpdHQKD/COuej5whIwJyCYwGtmQ3ja8418/jmRJmd3u2O6uHSL9YH8EPwKL31sB68vCWTU2+XB14idGBJx95IsLhWIsSarWANV94poucln7CdM8/Bu3+izYqJNmUEZSSBwZecFHTmcIRDne80w/KGTV6CVGNAbvUHer9E6UcYBs7B3R1lahROM/niLCXzQSVwTduu07+fA0o07hkHVoOwdW9cmWcvukr1uShLyWd+Ym22/Yp0rzJTz7N9S+44Mj69MJXbDG0440uH83b0PcQALNjQfQjrgvcj5LA6FHjmd8+McfDqfVXtkvTLYdgjfP1vQfcqJwhDTXWnNNEmc/QWSq9+4J3D1fufeo/LYH6KR6X4JvzCGJbZ7+2q5B4p41ZwKErxbEAnWhV3GY/kdAJmplL8JvdIRUHIf/Eb9p4QYYv0sLlnHW6DEADr0X/9e9vOgVPuMSq3gAZ
